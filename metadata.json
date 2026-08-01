@@ -1,0 +1,6 @@
+{
+  "name": "Helen Traditional Cloth Shop",
+  "description": "Authentic Ethiopian traditional clothing e-commerce store featuring handwoven Habesha Kemis, royal ceremonial dresses, men's attire, Telebirr & CBE payment options, custom tailoring, and Shiro Meda flagship store integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
